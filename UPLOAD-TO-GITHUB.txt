@@ -1,0 +1,50 @@
+DAILY PLATE — GITHUB PAGES FILES
+
+This is the combined app: daily fasting, weight calendar, wellbeing, both meal
+plans, shopping lists and prices, supplements, manual calorie logging, and PDFs.
+
+UPLOAD
+1. Unzip daily-plate-complete-github-pages.zip.
+2. Create or open your GitHub repository.
+3. Use Add file > Upload files. Upload everything inside the extracted folder,
+   preserving its folders. index.html must be at the repository root.
+   Upload the extracted files, not the ZIP itself.
+4. Commit the files to main.
+5. Open Settings > Pages. Select Deploy from a branch, main, /(root), then Save.
+6. Wait for the deployment. Open the website link shown in Settings > Pages.
+
+No build command, npm install, Actions configuration, domain change, or API key
+is needed for this prebuilt package. The repository name can be anything.
+If your file picker hides .nojekyll, reveal hidden files (Cmd+Shift+. on macOS)
+or create an empty .nojekyll file at the repository root.
+
+GitHub's instructions:
+https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+
+PHOTO ESTIMATES
+GitHub Pages hosts static files; it cannot run the OpenAI server. The hosted app
+supports meal-plan tracking and manual calories. For AI photo estimates, use
+the separate daily-plate-complete-local.zip package and its instructions.
+It includes the same combined app plus the local AI server. Do not put an
+OpenAI API key in files you upload to GitHub. API usage is billed separately.
+
+YOUR RECORDS
+Records stay in your browser and are not uploaded or synced. Export backups in
+Settings. To move from an old app, export there first, then restore its backup
+in the combined app's Settings. Old Still and Daily Plate backups are accepted;
+each changes only its own records. A complete backup includes both trackers.
+Changing from localhost to GitHub Pages creates a new storage location; use
+backup/restore to move your records. Keep backups private, outside GitHub.
+
+The overview combines the selected meal plan with the food journal. Record a
+meal once, in either place. The two food plans retain separate logs. The
+overview's protein total covers meal-plan records only; photo/manual entries
+in the food journal currently track calories, not protein.
+
+Daily fasting options are 12, 14 and 16 hours. Older longer-fast records remain
+readable. Reminders need the app open and cannot run reliably while closed.
+
+The PDFs and built-in food plans are public when you publish this package.
+Browser records and API keys are not in this ZIP. Visit the site online once
+to prepare offline files. Updates may require a second reload after opening
+online. On iPhone, use Safari > Share > Add to Home Screen.
